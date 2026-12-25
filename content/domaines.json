@@ -1,0 +1,58 @@
+{
+  "domaines": [
+    {
+      "icone": "bouclier",
+      "titre_fr": "Droit pénal spécial",
+      "titre_en": "Special criminal law",
+      "titre_ar": "القانون الجزائي الخاص",
+      "texte_fr": "Assistance lors de l'enquête et de l'instruction, défense devant les juridictions pénales.",
+      "texte_en": "Assistance during police inquiries and judicial investigation, and defence before the criminal courts.",
+      "texte_ar": "المرافقة خلال البحث والتحقيق، والدفاع أمام المحاكم الجزائية."
+    },
+    {
+      "icone": "mallette",
+      "titre_fr": "Droit pénal des affaires",
+      "titre_en": "Business criminal law",
+      "titre_ar": "القانون الجزائي للأعمال",
+      "texte_fr": "Conseil et défense des entreprises et de leurs dirigeants en matière pénale.",
+      "texte_en": "Advice and defence for companies and their managers in criminal matters.",
+      "texte_ar": "استشارة المؤسسات ومسيّريها والدفاع عنهم في المادة الجزائية."
+    },
+    {
+      "icone": "tribunal",
+      "titre_fr": "Contentieux civil et administratif",
+      "titre_en": "Civil and administrative litigation",
+      "titre_ar": "النزاعات المدنية والإدارية",
+      "texte_fr": "Litiges civils et recours devant les juridictions administratives.",
+      "texte_en": "Civil disputes and proceedings before the administrative courts.",
+      "texte_ar": "النزاعات المدنية والطعون أمام القضاء الإداري."
+    },
+    {
+      "icone": "sante",
+      "titre_fr": "Responsabilité médicale",
+      "titre_en": "Medical liability",
+      "titre_ar": "الأخطاء الطبية",
+      "texte_fr": "Analyse des dossiers d'erreur médicale et accompagnement dans les procédures.",
+      "texte_en": "Review of medical malpractice files and support throughout the proceedings.",
+      "texte_ar": "دراسة ملفات الأخطاء الطبية والمرافقة في الإجراءات."
+    },
+    {
+      "icone": "balance",
+      "titre_fr": "Pourvois en cassation",
+      "titre_en": "Cassation appeals",
+      "titre_ar": "الطعن بالتعقيب",
+      "texte_fr": "Rédaction et suivi des pourvois devant la Cour de cassation, en matière civile, commerciale et pénale.",
+      "texte_en": "Drafting and follow-up of appeals before the Court of Cassation in civil, commercial and criminal matters.",
+      "texte_ar": "تحرير مطالب التعقيب ومتابعتها أمام محكمة التعقيب في المادة المدنية والتجارية والجزائية."
+    },
+    {
+      "icone": "document",
+      "titre_fr": "Conseil & analyse juridique",
+      "titre_en": "Legal advice and analysis",
+      "titre_ar": "الاستشارة والتحليل القانوني",
+      "texte_fr": "Consultations nationales et internationales, rédaction et relecture de contrats.",
+      "texte_en": "National and international consultations, contract drafting and review.",
+      "texte_ar": "استشارات وطنية ودولية، وتحرير العقود ومراجعتها."
+    }
+  ]
+}

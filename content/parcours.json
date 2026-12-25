@@ -1,0 +1,162 @@
+{
+  "intro_fr": "Avocat près la Cour de cassation, Maître Adnen ABIDI allie la pratique de la plaidoirie en concours internationaux, l'expertise législative et la recherche universitaire en sciences criminelles.",
+  "intro_en": "An attorney before the Court of Cassation, Maître Adnen ABIDI combines pleading in international competitions, legislative expertise and academic research in criminal sciences.",
+  "intro_ar": "محامٍ لدى محكمة التعقيب، يجمع الأستاذ عدنان العبيدي بين الترافع في المسابقات الدولية والخبرة التشريعية والبحث الأكاديمي في العلوم الجنائية.",
+  "profil": [
+    {
+      "icone": "balance",
+      "titre_fr": "Plaidoirie internationale",
+      "titre_en": "International pleading",
+      "titre_ar": "الترافع على الصعيد الدولي",
+      "texte_fr": "Participation à des concours internationaux consacrés aux droits de l'homme et aux droits de la défense, et plusieurs prix de plaidoirie.",
+      "texte_en": "Participation in international competitions devoted to human rights and the rights of the defence, and several pleading awards.",
+      "texte_ar": "مشاركات في مسابقات دولية مخصصة لحقوق الإنسان وحقوق الدفاع، وعدة جوائز في المرافعة.",
+      "points_fr": "Concours international de plaidoiries pour les droits de l'homme – Mémorial de Caen, France\nPrix Mario Stasi – Paris\nPremier prix de la meilleure plaidoirie – Ordre national des avocats et section régionale de Tunis\nDeuxième prix – concours international « L'avocat et la paix »",
+      "points_en": "International human rights pleading competition – Caen Memorial, France\nMario Stasi Prize competition – Paris\nFirst prize for best pleading – National Bar Association and Tunis regional branch\nSecond prize – international competition “The Lawyer and Peace”",
+      "points_ar": "المسابقة العالمية للترافع في حقوق الإنسان – نُصب «الميموريال» بكاين، فرنسا\nالمسابقة الدولية للمرافعة «ماريو ستاسي» – باريس\nالجائزة الأولى لأحسن مرافعة – الهيئة الوطنية للمحامين والفرع الجهوي بتونس\nالجائزة الثانية – المناظرة الدولية «المحامي والسلام»"
+    },
+    {
+      "icone": "monde",
+      "titre_fr": "Coopération et formation",
+      "titre_en": "Cooperation and training",
+      "titre_ar": "التعاون الدولي والتكوين",
+      "texte_fr": "Formateur de formateurs et expert associé, il a contribué à la rédaction de guides juridiques et à la formation d'avocats et de magistrats sur les garanties du procès équitable.",
+      "texte_en": "A trainer of trainers and associate expert, he has contributed to drafting legal guides and to training lawyers and judges on fair trial guarantees.",
+      "texte_ar": "مدرّب للمدرّبين وخبير متعاون، ساهم في تحرير أدلة قانونية وفي تأطير المحامين والقضاة حول ضمانات المحاكمة العادلة وحقوق الدفاع.",
+      "points_fr": "American Bar Association (ABA)\nCoopération tuniso-allemande\nOrganisation mondiale contre la torture (OMCT)\nAvocats sans frontières (ASF)",
+      "points_en": "American Bar Association (ABA)\nTunisian-German cooperation\nWorld Organisation Against Torture (OMCT)\nAvocats Sans Frontières (ASF)",
+      "points_ar": "جمعية المحامين والقضاة الأمريكيين (ABA)\nالتعاون التونسي الألماني\nالمنظمة العالمية لمناهضة التعذيب (OMCT)\nمنظمة «محامون بلا حدود» (ASF)"
+    },
+    {
+      "icone": "livre",
+      "titre_fr": "Législation et recherche",
+      "titre_en": "Legislation and research",
+      "titre_ar": "التشريع والبحث الجامعي",
+      "texte_fr": "Une contribution à la réforme de la procédure pénale, à son enseignement et à la doctrine, au service d'une défense juridiquement argumentée.",
+      "texte_en": "A contribution to the reform of criminal procedure, its teaching and legal scholarship, in support of a well-argued defence.",
+      "texte_ar": "مساهمة في مراجعة الإجراءات الجزائية وتدريسها والكتابة فيها، بما يدعم دفاعًا مبنيًا على أسس قانونية وفقهية.",
+      "points_fr": "Expert auprès de la Commission nationale de révision du Code de procédure pénale\nEnseignant universitaire contractuel en droit pénal et procédure pénale\nÉtudes et publications juridiques spécialisées",
+      "points_en": "Expert with the National Commission for the Revision of the Code of Criminal Procedure\nContract university lecturer in criminal law and criminal procedure\nSpecialised legal studies and publications",
+      "points_ar": "خبير لدى اللجنة الوطنية لمراجعة مجلة الإجراءات الجزائية\nأستاذ جامعي متعاقد في القانون الجزائي والإجراءات الجزائية\nدراسات ومؤلفات قانونية متخصصة"
+    }
+  ],
+  "photo": "/images/sourire.jpg",
+  "etapes": [
+    {
+      "date_fr": "2008",
+      "date_en": "2008",
+      "date_ar": "2008",
+      "titre_fr": "Maîtrise en droit privé",
+      "titre_en": "Law degree (Maîtrise) in Private Law",
+      "titre_ar": "الأستاذية في الحقوق",
+      "texte_fr": "Branche judiciaire – Faculté de droit et des sciences politiques de Tunis.",
+      "texte_en": "Judicial track – Faculty of Law and Political Science of Tunis.",
+      "texte_ar": "اختصاص شعبة قضائية – كلية الحقوق والعلوم السياسية بتونس."
+    },
+    {
+      "date_fr": "2009",
+      "date_en": "2009",
+      "date_ar": "2009",
+      "titre_fr": "Entrée dans la profession d'avocat",
+      "titre_en": "Admission to the legal profession",
+      "titre_ar": "الالتحاق بمهنة المحاماة",
+      "texte_fr": "Début de l'exercice à Tunis.",
+      "texte_en": "Started practising in Tunis.",
+      "texte_ar": "بداية ممارسة المهنة بتونس."
+    },
+    {
+      "date_fr": "2010",
+      "date_en": "2010",
+      "date_ar": "2010",
+      "titre_fr": "Mastère en droit privé et sciences criminelles",
+      "titre_en": "Master's degree in Private Law and Criminal Sciences",
+      "titre_ar": "الماجستير في القانون الخاص وعلوم الإجرام",
+      "texte_fr": "Faculté de droit et des sciences politiques de Tunis.",
+      "texte_en": "Faculty of Law and Political Science of Tunis.",
+      "texte_ar": "كلية الحقوق والعلوم السياسية بتونس."
+    },
+    {
+      "date_fr": "Dès 2014",
+      "date_en": "Since 2014",
+      "date_ar": "منذ 2014",
+      "titre_fr": "Expert – réforme de la procédure pénale",
+      "titre_en": "Expert – criminal procedure reform",
+      "titre_ar": "خبير في مراجعة الإجراءات الجزائية",
+      "texte_fr": "Auprès de la Commission nationale de révision du Code de procédure pénale.",
+      "texte_en": "With the National Commission for the Revision of the Code of Criminal Procedure.",
+      "texte_ar": "لدى اللجنة الوطنية لمراجعة مجلة الإجراءات الجزائية."
+    },
+    {
+      "date_fr": "2017 – 2021",
+      "date_en": "2017 – 2021",
+      "date_ar": "2017 – 2021",
+      "titre_fr": "Enseignant vacataire",
+      "titre_en": "Part-time university lecturer",
+      "titre_ar": "مدرّس عرضي بالجامعة",
+      "texte_fr": "Procédure pénale, puis criminologie et prévention de la délinquance, dans deux facultés de Tunis.",
+      "texte_en": "Criminal procedure, then criminology and crime prevention, at two faculties in Tunis.",
+      "texte_ar": "الإجراءات الجزائية، ثم علم الإجرام والوقاية من الانحراف، بكليتين في تونس."
+    },
+    {
+      "date_fr": "Diplôme complémentaire",
+      "date_en": "Additional diploma",
+      "date_ar": "شهادة تكميلية",
+      "titre_fr": "Droit et éthique médicale",
+      "titre_en": "Medical law and ethics",
+      "titre_ar": "القانون والأخلاقيات الطبية",
+      "texte_fr": "Études complémentaires – Faculté de médecine de Monastir.",
+      "texte_en": "Complementary studies – Faculty of Medicine of Monastir.",
+      "texte_ar": "شهادة الدراسات التكميلية – كلية الطب بالمنستير."
+    }
+  ],
+  "missions": [
+    {
+      "titre_fr": "Analyse juridique et consultations internationales",
+      "titre_en": "Legal analysis and international consultancy",
+      "titre_ar": "التحليل القانوني والاستشارات الدولية",
+      "texte_fr": "Expert",
+      "texte_en": "Expert",
+      "texte_ar": "خبير"
+    },
+    {
+      "titre_fr": "État de droit",
+      "titre_en": "Rule of law",
+      "titre_ar": "دعم سيادة القانون",
+      "texte_fr": "Expert auprès de l'American Bar Association (ABA ROLI)",
+      "texte_en": "Expert with the American Bar Association (ABA ROLI)",
+      "texte_ar": "خبير مع جمعية المحامين والقضاة الأمريكيين (ABA)"
+    },
+    {
+      "titre_fr": "Prévention de la torture",
+      "titre_en": "Prevention of torture",
+      "titre_ar": "الوقاية من التعذيب",
+      "texte_fr": "Intervenant auprès de l'Instance nationale pour la prévention de la torture",
+      "texte_en": "Contributor to the National Authority for the Prevention of Torture",
+      "texte_ar": "متدخّل لدى الهيئة الوطنية للوقاية من التعذيب"
+    },
+    {
+      "titre_fr": "Domaine public hydraulique",
+      "titre_en": "Public water domain",
+      "titre_ar": "الملك العمومي للمياه",
+      "texte_fr": "Coopération tuniso-allemande – infractions au domaine public de l'eau",
+      "texte_en": "Tunisian-German cooperation – offences against the public water domain",
+      "texte_ar": "التعاون التونسي الألماني – جرائم الاعتداء على الملك العمومي للمياه"
+    },
+    {
+      "titre_fr": "Erreurs médicales",
+      "titre_en": "Medical malpractice",
+      "titre_ar": "الأخطاء الطبية",
+      "texte_fr": "Expertise en responsabilité médicale",
+      "texte_en": "Expertise in medical liability",
+      "texte_ar": "خبير في الأخطاء الطبية"
+    },
+    {
+      "titre_fr": "Contentieux administratif",
+      "titre_en": "Administrative litigation",
+      "titre_ar": "المنازعات الإدارية",
+      "texte_fr": "Avocat de la municipalité de La Soukra (5 ans), de la municipalité d'El Mourouj (4 ans) et de La Poste (5 ans)",
+      "texte_en": "Attorney for the Municipality of La Soukra (5 years), the Municipality of El Mourouj (4 years) and the Tunisian Post (5 years)",
+      "texte_ar": "محامي بلدية سكرة (5 سنوات) وبلدية المروج (4 سنوات) والبريد (5 سنوات)"
+    }
+  ]
+}

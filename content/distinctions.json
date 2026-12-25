@@ -1,0 +1,155 @@
+{
+  "prix": [
+    {
+      "photo": "/images/prix-plaidoirie.jpg",
+      "date": "2014 – 2015",
+      "titre_fr": "Prix de la meilleure plaidoirie",
+      "titre_en": "Best Pleading Award",
+      "titre_ar": "جائزة أحسن مرافعة",
+      "texte_fr": "Ordre national des avocats de Tunisie – « Guerre et paix »",
+      "texte_en": "Tunisian National Bar Association – “War and Peace”",
+      "texte_ar": "الهيئة الوطنية للمحامين بتونس – «الحرب والسلم»"
+    },
+    {
+      "photo": "/images/iwatch.jpg",
+      "date": "2016",
+      "titre_fr": "Premier prix « Plaidoirie contre la corruption »",
+      "titre_en": "First prize, “Pleading against Corruption”",
+      "titre_ar": "الجائزة الأولى «مرافعة ضد الفساد»",
+      "texte_fr": "Organisation I Watch",
+      "texte_en": "I Watch organisation",
+      "texte_ar": "منظمة أنا يقظ"
+    },
+    {
+      "photo": "/images/avocat-paix.jpg",
+      "date": "2017",
+      "titre_fr": "Concours international de plaidoirie",
+      "titre_en": "International pleading competition",
+      "titre_ar": "المناظرة الدولية في الترافع",
+      "texte_fr": "Hommage de l'Ordre national des avocats – « L'avocat et la paix »",
+      "texte_en": "Tribute from the National Bar Association – “The Lawyer and Peace”",
+      "texte_ar": "تكريم من الهيئة الوطنية للمحامين – «المحامي والسلام»"
+    },
+    {
+      "photo": "/images/aba.jpg",
+      "date": "2018",
+      "titre_fr": "Certificat de reconnaissance",
+      "titre_en": "Certificate of Appreciation",
+      "titre_ar": "شهادة شكر وتقدير",
+      "texte_fr": "American Bar Association – guide de l'avocat sur la loi n° 5 de 2016",
+      "texte_en": "American Bar Association – lawyer's guide to Law No. 5 of 2016",
+      "texte_ar": "جمعية المحامين والقضاة الأمريكيين – دليل المحامي على ضوء القانون عدد 5 لسنة 2016"
+    }
+  ],
+  "trophees": [
+    "/images/prix-2.jpg",
+    "/images/prix-1.jpg"
+  ],
+  "certificats": [
+    {
+      "photo": "/images/cert-7.jpg",
+      "titre_fr": "Formateur expert – loi n° 5 de 2016",
+      "titre_en": "Expert and trainer – Law No. 5 of 2016",
+      "titre_ar": "خبير ومدرّب – القانون عدد 5 لسنة 2016",
+      "date": "ABA"
+    },
+    {
+      "photo": "/images/cert-18.jpg",
+      "titre_fr": "Certificat de reconnaissance (version anglaise)",
+      "titre_en": "Certificate of Appreciation (English version)",
+      "titre_ar": "شهادة تقدير (النسخة الإنجليزية)",
+      "date": "ABA · 2018"
+    },
+    {
+      "photo": "/images/cert-8.jpg",
+      "titre_fr": "Lutte contre la traite des personnes – avancé",
+      "titre_en": "Combating human trafficking – advanced",
+      "titre_ar": "مكافحة الاتجار بالأشخاص – مستوى متقدم",
+      "date": "2019"
+    },
+    {
+      "photo": "/images/cert-9.jpg",
+      "titre_fr": "Lutte contre la traite des personnes – intermédiaire",
+      "titre_en": "Combating human trafficking – intermediate",
+      "titre_ar": "مكافحة الاتجار بالأشخاص – مستوى متوسط",
+      "date": "2019"
+    },
+    {
+      "photo": "/images/cert-10.jpg",
+      "titre_fr": "Lutte contre la traite des personnes – initiation",
+      "titre_en": "Combating human trafficking – introductory",
+      "titre_ar": "مكافحة الاتجار بالأشخاص – مستوى تمهيدي",
+      "date": "2019"
+    },
+    {
+      "photo": "/images/cert-11.jpg",
+      "titre_fr": "Loi n° 58 de 2017 – violence à l'égard des femmes",
+      "titre_en": "Law No. 58 of 2017 – violence against women",
+      "titre_ar": "القانون عدد 58 لسنة 2017 – العنف ضد المرأة",
+      "date": "2019"
+    },
+    {
+      "photo": "/images/cert-14.jpg",
+      "titre_fr": "Formation approfondie en médiation (30 h)",
+      "titre_en": "In-depth mediation training (30 hours)",
+      "titre_ar": "تكوين معمّق في الوساطة (30 ساعة)",
+      "date": "2018"
+    },
+    {
+      "photo": "/images/cert-12.jpg",
+      "titre_fr": "Protection des données personnelles – UIA",
+      "titre_en": "Personal data protection – UIA",
+      "titre_ar": "حماية المعطيات الشخصية – UIA",
+      "date": "2018"
+    },
+    {
+      "photo": "/images/cert-19.jpg",
+      "titre_fr": "Actualité du droit foncier",
+      "titre_en": "Recent developments in real estate law",
+      "titre_ar": "الجديد في القانون العقاري",
+      "date": "2018"
+    },
+    {
+      "photo": "/images/cert-25.jpg",
+      "titre_fr": "Concours national de plaidoyer « Parlons climat »",
+      "titre_en": "National climate advocacy competition (participation)",
+      "titre_ar": "المسابقة الوطنية للمرافعة حول المناخ (مشاركة)",
+      "date": "2017"
+    },
+    {
+      "photo": "/images/cert-20.jpg",
+      "titre_fr": "Législations arabes face à la corruption",
+      "titre_en": "Arab legislation against corruption",
+      "titre_ar": "التشريعات العربية في مواجهة الفساد",
+      "date": "2016"
+    },
+    {
+      "photo": "/images/cert-22.jpg",
+      "titre_fr": "L'administrateur indépendant",
+      "titre_en": "The independent board member",
+      "titre_ar": "العضو المستقل بمجلس الإدارة",
+      "date": "2015"
+    },
+    {
+      "photo": "/images/cert-21.jpg",
+      "titre_fr": "Les droits de la défense",
+      "titre_en": "The rights of the defence",
+      "titre_ar": "حقوق الدفاع",
+      "date": "2012"
+    },
+    {
+      "photo": "/images/cert-23.jpg",
+      "titre_fr": "Rédaction des documents d'arbitrage",
+      "titre_en": "Drafting arbitration documents",
+      "titre_ar": "كتابة أوراق التحكيم",
+      "date": "2012"
+    },
+    {
+      "photo": "/images/cert-6.jpg",
+      "titre_fr": "Justice transitionnelle",
+      "titre_en": "Transitional justice",
+      "titre_ar": "العدالة الانتقالية",
+      "date": ""
+    }
+  ]
+}

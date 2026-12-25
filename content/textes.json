@@ -1,0 +1,28 @@
+{
+  "accueil": {
+    "photo": "/images/portrait.jpg",
+    "accroche_fr": "Avocat près la Cour de cassation",
+    "accroche_en": "Attorney before the Court of Cassation",
+    "accroche_ar": "محامٍ لدى محكمة التعقيب",
+    "texte_fr": "Cabinet spécialisé en droit pénal spécial et en droit pénal des affaires. Auteur de plusieurs articles juridiques publiés.",
+    "texte_en": "A firm specialising in special criminal law and business criminal law. Author of several published legal articles.",
+    "texte_ar": "مكتب متخصص في القانون الجزائي الخاص والقانون الجزائي للأعمال. صاحب عدة مقالات قانونية منشورة."
+  },
+  "cabinet": {
+    "titre_fr": "Une défense rigoureuse, un conseil sur mesure",
+    "titre_en": "Rigorous defence, tailored advice",
+    "titre_ar": "دفاع متين واستشارة تناسب وضعيتكم",
+    "texte_fr": "Situé au cœur de Tunis, le cabinet de Maître Adnen ABIDI accompagne particuliers et entreprises à chaque étape de leurs démarches juridiques : de la consultation préalable jusqu'au pourvoi devant la Cour de cassation.",
+    "texte_en": "Located in the heart of Tunis, the law office of Maître Adnen ABIDI assists individuals and companies at every stage of their legal matters, from the initial consultation to appeals before the Court of Cassation.",
+    "texte_ar": "يقع مكتب الأستاذ عدنان العبيدي في قلب العاصمة تونس، ويرافق الأفراد والمؤسسات في كل مراحل إجراءاتهم القانونية: من الاستشارة الأولى إلى الطعن أمام محكمة التعقيب."
+  },
+  "assurance": {
+    "photo": "/images/salle.jpg",
+    "titre_fr": "Cabinet assuré en responsabilité civile",
+    "titre_en": "A firm covered by civil liability insurance",
+    "titre_ar": "مكتب متعاقد مع شركة تأمين تغطي المسؤولية المدنية",
+    "texte_fr": "Le cabinet est lié par contrat à une compagnie d'assurance qui couvre sa responsabilité civile, pour la protection de ses clients.",
+    "texte_en": "The firm is under contract with an insurance company that covers its civil liability, for the protection of its clients.",
+    "texte_ar": "يرتبط المكتب بعقد مع شركة تأمين تغطي مسؤوليته المدنية، حمايةً لمصالح حرفائه."
+  }
+}
