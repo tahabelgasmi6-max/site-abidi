@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Cabinet Maître Adnen ABIDI, avocat depuis 2009">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E3CC9A"/>
+      <stop offset=".5" stop-color="#C2A878"/>
+      <stop offset="1" stop-color="#8C735B"/>
+    </linearGradient>
+  </defs>
+  <!-- Hexagone : solidité / institution -->
+  <path d="M60 4 108 32v56L60 116 12 88V32Z" fill="#0B0B0B" stroke="url(#g)" stroke-width="2.5"/>
+  <path d="M60 12 101 36v48L60 108 19 84V36Z" fill="none" stroke="url(#g)" stroke-width=".8" opacity=".6"/>
+  <!-- Balance de la justice -->
+  <g transform="translate(9 3) scale(.85)">
+    <g fill="none" stroke="url(#g)" stroke-width="2.3" stroke-linecap="round">
+      <path d="M60 26v52M42 34h36M52 80h16"/>
+      <path d="M42 34 34 52M42 34l8 18M78 34l-8 18M78 34l8 18"/>
+      <path d="M32 52a10 6 0 0 0 20 0ZM68 52a10 6 0 0 0 20 0Z" fill="url(#g)" fill-opacity=".15"/>
+    </g>
+    <circle cx="60" cy="24" r="3" fill="url(#g)"/>
+  </g>
+  <!-- Bandeau : ancienneté -->
+  <path d="M3 76h114v14H3Z" fill="#C2A878"/>
+  <text x="60" y="86" text-anchor="middle" textLength="102" font-family="Georgia,serif" font-size="8.6" font-weight="700" fill="#0B0B0B">AVOCAT DEPUIS 2009</text>
+  <!-- Monogramme -->
+  <text x="61" y="103" text-anchor="middle" font-family="'Playfair Display',Georgia,serif" font-size="10.5" font-weight="700" letter-spacing="2" fill="#E3CC9A">AA</text>
+</svg>
