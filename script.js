@@ -23,6 +23,14 @@ const io = new IntersectionObserver(entries => entries.forEach(e => {
 }), { threshold: 0.12 });
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
+// Bandeau : toutes ses photos se chargent dès qu'on s'en approche, sinon elles défilent vides
+const bandeau = document.querySelector('.bandeau');
+if (bandeau) new IntersectionObserver((entries, obs) => {
+  if (!entries.some(e => e.isIntersecting)) return;
+  bandeau.querySelectorAll('img').forEach(img => { img.loading = 'eager'; });
+  obs.disconnect();
+}, { rootMargin: '1500px 0px' }).observe(bandeau);
+
 // Langue AR / FR / EN (la langue enregistrée est appliquée dans le <head>)
 const html = document.documentElement;
 const tr = (fr, ar, en) => ({ fr, ar, en })[html.lang];
@@ -46,12 +54,19 @@ couleurs.addEventListener('click', () => {
   try { localStorage.setItem('couleurs', clair ? 'clair' : 'sombre'); } catch (e) {}
 });
 
+// Musique : seulement au clic (les navigateurs bloquent le son automatique), en pause quand l'onglet est masqué
+const musique = document.getElementById('musique'), lecteur = document.getElementById('lecteur');
+musique.addEventListener('click', () => { if (lecteur.paused) lecteur.play().catch(() => {}); else lecteur.pause(); });
+['play', 'pause', 'error'].forEach(n => lecteur.addEventListener(n, () => musique.setAttribute('aria-pressed', n === 'play')));
+document.addEventListener('visibilitychange', () => { if (document.hidden) lecteur.pause(); });
+
 // Libellés et message WhatsApp dans la langue affichée
 function majLiens() {
   const texte = tr('Bonjour Maître, je souhaite contacter votre cabinet.', 'السلام عليكم أستاذ، أرغب في التواصل مع مكتبكم.', 'Hello Maître, I would like to contact your law office.');
   document.querySelectorAll('.js-wa').forEach(a => { a.href = 'https://wa.me/21698521002?text=' + encodeURIComponent(texte); });
   couleurs.setAttribute('aria-label', tr('Couleurs claires', 'الألوان الفاتحة', 'Light colours'));
   couleurs.setAttribute('aria-pressed', html.classList.contains('clair'));
+  musique.setAttribute('aria-label', tr('Musique douce', 'موسيقى هادئة', 'Soft music'));
   const haut = fleche.classList.contains('haut');
   fleche.setAttribute('aria-label', haut ? tr('Haut de page', 'إلى أعلى الصفحة', 'Back to top') : tr('Bas de page', 'إلى أسفل الصفحة', 'Go to bottom'));
 }

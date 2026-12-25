@@ -51,6 +51,17 @@ const titreArticle = x => aTexte(x) ? `<a href="${src(x.url)}">${ta(x, 'titre')}
 
 const prix = x => `<figure class="award reveal">${lien(x.photo, x.titre_ar)}<figcaption><span class="date"><bdi>${e(x.date)}</bdi></span><h3>${t(x, 'titre')}</h3><p>${t(x, 'texte')}</p></figcaption></figure>`;
 
+// Dimensions d'un JPEG : la place est réservée avant le chargement, le bandeau ne saute pas
+const taille = p => {
+  const f = ici(p.replace(/^\//, ''));
+  const b = fs.existsSync(f) ? fs.readFileSync(f) : Buffer.alloc(0);
+  if (b.length < 4 || b.readUInt16BE(0) !== 0xFFD8) return '';
+  for (let i = 2; i < b.length - 9; i += 2 + b.readUInt16BE(i + 2)) if (b[i + 1] >= 0xC0 && b[i + 1] <= 0xC2) return ` width="${b.readUInt16BE(i + 7)}" height="${b.readUInt16BE(i + 5)}"`;
+  return '';
+};
+// Les 8 premières photos de la galerie, en double : la boucle est sans couture
+const serie = copie => `<div class="serie"${copie ? ' aria-hidden="true"' : ''}>${lire('galerie').photos.slice(0, 8).map(x => `<a href="galerie.html"${copie ? ' tabindex="-1"' : ''}><img src="${src(x.photo)}" alt="${copie ? '' : e(x.titre_ar)}"${taille(x.photo)} loading="lazy"></a>`).join('')}</div>`;
+
 const blocs = {
   'accueil-photo': `<img src="${src(accueil.photo)}" alt="الأستاذ عدنان العبيدي برداء المحاماة" fetchpriority="high">`,
   'accueil-accroche': t(accueil, 'accroche'),
@@ -66,6 +77,7 @@ const blocs = {
   etapes: lignes(parcours.etapes, x => `<li class="reveal"><span class="date">${date(x)}</span><h3>${t(x, 'titre')}</h3><p>${t(x, 'texte')}</p></li>`),
   missions: lignes(parcours.missions, x => `<li><b>${t(x, 'titre')}</b><span>${t(x, 'texte')}</span></li>`),
   domaines: lignes(lire('domaines').domaines, x => `<article class="card reveal">${icone(x.icone)}<h3>${t(x, 'titre')}</h3><p>${t(x, 'texte')}</p></article>`),
+  bandeau: serie(false) + serie(true),
   prix: lignes(distinctions.prix.slice(0, 4), prix),
   articles: lignes(articles.slice(0, 3), x => `<li><span class="date"><bdi>${e(x.date.slice(0, 4))}</bdi></span><div><h3>${titreArticle(x)}</h3><p>${x.revue_ar ? ta(x, 'revue') : extraits(x)}</p></div></li>`),
 };
