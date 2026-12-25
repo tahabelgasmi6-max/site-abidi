@@ -1,0 +1,15 @@
+{
+  "photos": [
+    { "photo": "/images/galerie-escalier.jpg", "titre_ar": "الأستاذ عدنان العبيدي برداء المحاماة", "titre_fr": "Maître Adnen ABIDI en robe d'avocat", "titre_en": "Maître Adnen ABIDI in his lawyer's robe" },
+    { "photo": "/images/galerie-plaidoirie.jpg", "titre_ar": "أثناء الترافع في مسابقة دولية للمرافعة", "titre_fr": "En pleine plaidoirie, lors d'un concours international", "titre_en": "Pleading at an international competition" },
+    { "photo": "/images/galerie-bibliotheque.jpg", "titre_ar": "بين كتب القانون", "titre_fr": "Parmi les livres de droit", "titre_en": "Among the law books" },
+    { "photo": "/images/galerie-concours.jpg", "titre_ar": "مع محامين مشاركين في المسابقة الدولية للمرافعة", "titre_fr": "Avec des confrères au concours international de plaidoiries", "titre_en": "With fellow lawyers at the international pleading competition" },
+    { "photo": "/images/galerie-costume.jpg", "titre_ar": "صورة رسمية", "titre_fr": "Portrait officiel", "titre_en": "Official portrait" },
+    { "photo": "/images/galerie-television.jpg", "titre_ar": "في برنامج «الحقائق الأربع»", "titre_fr": "Dans l'émission « Les Quatre Vérités »", "titre_en": "On the TV programme “The Four Truths”" },
+    { "photo": "/images/galerie-bureau.jpg", "titre_ar": "برداء المحاماة", "titre_fr": "En robe d'avocat", "titre_en": "In his lawyer's robe" },
+    { "photo": "/images/galerie-revue.jpg", "titre_ar": "حوار مع مجلة «القانونية»، جوان 2019", "titre_fr": "Entretien avec la revue « Infos Juridiques », juin 2019", "titre_en": "Interview with the law review “Infos Juridiques”, June 2019" },
+    { "photo": "/images/galerie-noir-blanc.jpg", "titre_ar": "بورتريه بالأبيض والأسود", "titre_fr": "Portrait en noir et blanc", "titre_en": "Black and white portrait" },
+    { "photo": "/images/galerie-sourire.jpg", "titre_ar": "ابتسامة وثقة", "titre_fr": "Sourire et confiance", "titre_en": "A confident smile" },
+    { "photo": "/images/galerie-robe.jpg", "titre_ar": "رداء المحاماة وقفازات الملاكمة", "titre_fr": "La robe et les gants de boxe", "titre_en": "The robe and the boxing gloves" }
+  ]
+}

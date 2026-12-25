@@ -49,6 +49,8 @@ const extrait = (x, l) => { const mots = markdown(x['corps_' + l]).replace(/<\/(
 const extraits = x => LANGUES.map(l => x['corps_' + l]?.trim() ? `<span class="${l}">${extrait(x, l)}</span>` : `<span class="${l}" lang="ar" dir="rtl">${extrait(x, 'ar')}</span>`).join('');
 const titreArticle = x => aTexte(x) ? `<a href="${src(x.url)}">${ta(x, 'titre')}</a>` : ta(x, 'titre');
 
+const prix = x => `<figure class="award reveal">${lien(x.photo, x.titre_ar)}<figcaption><span class="date"><bdi>${e(x.date)}</bdi></span><h3>${t(x, 'titre')}</h3><p>${t(x, 'texte')}</p></figcaption></figure>`;
+
 const blocs = {
   'accueil-photo': `<img src="${src(accueil.photo)}" alt="الأستاذ عدنان العبيدي برداء المحاماة" fetchpriority="high">`,
   'accueil-accroche': t(accueil, 'accroche'),
@@ -64,9 +66,7 @@ const blocs = {
   etapes: lignes(parcours.etapes, x => `<li class="reveal"><span class="date">${date(x)}</span><h3>${t(x, 'titre')}</h3><p>${t(x, 'texte')}</p></li>`),
   missions: lignes(parcours.missions, x => `<li><b>${t(x, 'titre')}</b><span>${t(x, 'texte')}</span></li>`),
   domaines: lignes(lire('domaines').domaines, x => `<article class="card reveal">${icone(x.icone)}<h3>${t(x, 'titre')}</h3><p>${t(x, 'texte')}</p></article>`),
-  prix: lignes(distinctions.prix, x => `<figure class="award reveal">${lien(x.photo, x.titre_ar)}<figcaption><span class="date"><bdi>${e(x.date)}</bdi></span><h3>${t(x, 'titre')}</h3><p>${t(x, 'texte')}</p></figcaption></figure>`),
-  trophees: lignes(distinctions.trophees, x => lien(x, 'دروع وجوائز الأستاذ عدنان العبيدي')),
-  certificats: lignes(distinctions.certificats, x => `<figure>${lien(x.photo, 'شهادة: ' + x.titre_ar)}<figcaption>${t(x, 'titre')}${x.date ? ` <span class="date">${e(x.date)}</span>` : ''}</figcaption></figure>`),
+  prix: lignes(distinctions.prix.slice(0, 4), prix),
   articles: lignes(articles.slice(0, 3), x => `<li><span class="date"><bdi>${e(x.date.slice(0, 4))}</bdi></span><div><h3>${titreArticle(x)}</h3><p>${x.revue_ar ? ta(x, 'revue') : extraits(x)}</p></div></li>`),
 };
 
@@ -101,7 +101,7 @@ function page(fichier, { titre, description, image, donnees, contenu }) {
   if (image) p = remplace(p, /(<meta property="og:image" content=")[^"]*/, (_, a) => a + src(image));
   p = remplace(p, /<script type="application\/ld\+json">[\s\S]*?<\/script>/, () => donnees ? `<script type="application/ld+json">${JSON.stringify(donnees).replace(/</g, '\\u003c')}</script>` : '');
   p = remplace(p, /<main>[\s\S]*<\/main>/, () => `<main>\n${contenu}\n</main>`);
-  p = p.replace(/href="#(?=[a-z])/g, 'href="index.html#').replace('<a href="articles.html">', '<a href="articles.html" aria-current="page">')
+  p = p.replace(/href="#(?=[a-z])/g, 'href="index.html#').replace(`<a href="${fichier}"><span`, `<a href="${fichier}" aria-current="page"><span`)
     .replace(/(href|src)="(?!https?:|tel:|mailto:|[/#])/g, `$1="${base}`);
   fs.writeFileSync(ici(fichier), officiel(p, encodeURI(fichier.slice(0, -5)))); // Netlify sert les pages sans « .html »
 }
@@ -118,6 +118,46 @@ page('articles.html', {
       </div>
       <div class="cards three">
         ${lignes(articles, x => `<article class="card article">${x.photo ? `<img src="${src(x.photo)}" alt="" loading="lazy">` : ''}<span class="date">${dateArticle(x)}</span><h2>${titreArticle(x)}</h2>${x.revue_ar ? `<p class="revue">${ta(x, 'revue')}</p>` : ''}${aTexte(x) ? `<p>${extraits(x)}</p><span class="lire" aria-hidden="true">${l3("Lire l'article", 'اقرأ المقال', 'Read the article')}</span>` : ''}</article>`)}
+      </div>
+    </div>
+  </section>`,
+});
+
+page('distinctions.html', {
+  titre: 'الجوائز والشهادات',
+  description: 'جوائز المرافعة وشهادات التقدير والدورات التكوينية للأستاذ عدنان العبيدي (Maître Adnen ABIDI)، محامٍ لدى التعقيب بتونس.',
+  contenu: `  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">${l3('Distinctions', 'الجوائز والتكريمات', 'Awards')}</span>
+        <h1>${l3('Prix de plaidoirie et reconnaissances', 'جوائز المرافعة وشهادات التقدير', 'Advocacy awards and recognition')}</h1>
+      </div>
+      <div class="awards">
+        ${lignes(distinctions.prix, prix)}
+      </div>
+      <div class="photos two">
+        ${lignes(distinctions.trophees, x => lien(x, 'دروع وجوائز الأستاذ عدنان العبيدي'))}
+      </div>
+      <h2 class="strip-title">${l3('Certificats et formations', 'الشهادات والدورات التكوينية', 'Certificates and training')}</h2>
+      <div class="certificats">
+        ${lignes(distinctions.certificats, x => `<figure>${lien(x.photo, 'شهادة: ' + x.titre_ar)}<figcaption>${t(x, 'titre')}${x.date ? ` <span class="date">${e(x.date)}</span>` : ''}</figcaption></figure>`)}
+      </div>
+    </div>
+  </section>`,
+});
+
+page('galerie.html', {
+  titre: 'محطّات في صور',
+  description: 'صور الأستاذ عدنان العبيدي (Maître Adnen ABIDI)، محامٍ لدى التعقيب بتونس: المرافعات والمسابقات والإعلام.',
+  contenu: `  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">${l3('Galerie', 'الصور', 'Gallery')}</span>
+        <h1>${l3('Moments en images', 'محطّات في صور', 'Moments in pictures')}</h1>
+        <p>${l3('Plaidoiries, concours et médias', 'مرافعات ومسابقات وحضور إعلامي', 'Pleadings, competitions and media')}</p>
+      </div>
+      <div class="galerie">
+        ${lignes(lire('galerie').photos, x => `<figure>${lien(x.photo, x.titre_ar)}<figcaption>${t(x, 'titre')}</figcaption></figure>`)}
       </div>
     </div>
   </section>`,

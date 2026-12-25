@@ -12,6 +12,11 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Escape' && nav.classList.contains('open')) { menu.click(); menu.focus(); }
 });
 
+// Arrivée depuis une autre page (index.html#rdv) : on se recale une fois polices et images en place
+addEventListener('load', () => document.fonts.ready.then(() => {
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView({ behavior: 'instant' });
+}));
+
 // Apparition au défilement
 const io = new IntersectionObserver(entries => entries.forEach(e => {
   if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
@@ -32,10 +37,21 @@ document.querySelectorAll('.lang-btn').forEach(b => b.addEventListener('click', 
   try { localStorage.setItem('lang', l); } catch (e) {} // bloqué si le visiteur refuse le stockage
 }));
 
+// Couleurs : sombre par défaut, claires au clic (le choix enregistré est appliqué dans le <head>)
+const couleurs = document.getElementById('couleurs');
+couleurs.addEventListener('click', () => {
+  const clair = html.classList.toggle('clair');
+  document.querySelector('meta[name="theme-color"]').content = clair ? '#FBF9F4' : '#0B0B0B';
+  majLiens();
+  try { localStorage.setItem('couleurs', clair ? 'clair' : 'sombre'); } catch (e) {}
+});
+
 // Libellés et message WhatsApp dans la langue affichée
 function majLiens() {
   const texte = tr('Bonjour Maître, je souhaite contacter votre cabinet.', 'السلام عليكم أستاذ، أرغب في التواصل مع مكتبكم.', 'Hello Maître, I would like to contact your law office.');
   document.querySelectorAll('.js-wa').forEach(a => { a.href = 'https://wa.me/21698521002?text=' + encodeURIComponent(texte); });
+  couleurs.setAttribute('aria-label', tr('Couleurs claires', 'الألوان الفاتحة', 'Light colours'));
+  couleurs.setAttribute('aria-pressed', html.classList.contains('clair'));
   const haut = fleche.classList.contains('haut');
   fleche.setAttribute('aria-label', haut ? tr('Haut de page', 'إلى أعلى الصفحة', 'Back to top') : tr('Bas de page', 'إلى أسفل الصفحة', 'Go to bottom'));
 }
@@ -45,6 +61,7 @@ const fleche = document.getElementById('fleche');
 let dernierY = scrollY;
 addEventListener('scroll', () => {
   const y = Math.max(scrollY, 0), fin = y + innerHeight >= html.scrollHeight - 80;
+  fleche.style.setProperty('--p', Math.min(100, y / (html.scrollHeight - innerHeight) * 100));
   if (Math.abs(y - dernierY) < 6 && !fin && y > 120) return; // ignore les micro-mouvements du doigt
   fleche.classList.toggle('haut', fin || y < dernierY);
   fleche.hidden = y <= 120;
@@ -54,6 +71,41 @@ addEventListener('scroll', () => {
 fleche.addEventListener('click', () => scrollTo({ top: fleche.classList.contains('haut') ? 0 : html.scrollHeight }));
 
 document.getElementById('year').textContent = new Date().getFullYear();
+
+// Galerie, prix et certificats : la photo s'ouvre en grand sur place (sans JS, le lien ouvre l'image)
+const photos = [...document.querySelectorAll(':is(.galerie, .awards, .photos, .certificats) a')];
+if (photos.length) {
+  const boite = document.createElement('dialog');
+  boite.className = 'visionneuse';
+  boite.innerHTML = '<img alt=""><p></p><button type="button" class="fermer">✕</button><button type="button" class="gauche">‹</button><button type="button" class="droite">›</button>';
+  document.body.append(boite);
+  const bouton = c => boite.querySelector('.' + c);
+  let i = 0;
+  const montrer = n => {
+    i = (n + photos.length) % photos.length;
+    const img = boite.querySelector('img');
+    img.src = photos[i].href;
+    img.alt = photos[i].firstElementChild.alt;
+    boite.querySelector('p').innerHTML = photos[i].parentElement.querySelector(':scope > figcaption h3, :scope > figcaption:not(:has(h3))')?.innerHTML ?? '';
+  };
+  const sens = () => html.dir === 'rtl' ? -1 : 1; // en arabe, la photo suivante est à gauche
+  photos.forEach((a, n) => a.addEventListener('click', e => {
+    e.preventDefault();
+    boite.setAttribute('aria-label', tr('Photo agrandie', 'صورة مكبّرة', 'Enlarged photo'));
+    bouton('fermer').setAttribute('aria-label', tr('Fermer', 'إغلاق', 'Close'));
+    bouton(sens() > 0 ? 'droite' : 'gauche').setAttribute('aria-label', tr('Photo suivante', 'الصورة التالية', 'Next photo'));
+    bouton(sens() > 0 ? 'gauche' : 'droite').setAttribute('aria-label', tr('Photo précédente', 'الصورة السابقة', 'Previous photo'));
+    montrer(n);
+    boite.showModal();
+  }));
+  bouton('gauche').addEventListener('click', () => montrer(i - sens()));
+  bouton('droite').addEventListener('click', () => montrer(i + sens()));
+  boite.addEventListener('click', e => { if (e.target === boite || e.target.closest('.fermer')) boite.close(); });
+  boite.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft') montrer(i - sens());
+    if (e.key === 'ArrowRight') montrer(i + sens());
+  });
+}
 
 // Rendez-vous : la demande est rédigée ici puis envoyée par le visiteur sur WhatsApp
 const form = document.getElementById('rdv-form')?.elements; // absent des pages d'articles

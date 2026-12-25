@@ -211,3 +211,18 @@ collections:
               - { name: titre_fr, label: "العنوان (فرنسي)", widget: string }
               - { name: titre_en, label: "العنوان (إنجليزي – اختياري)", widget: string, required: false }
               - { name: date, label: "السنة أو الجهة", widget: string, required: false }
+
+      - name: galerie
+        label: "الصور – Galerie"
+        file: content/galerie.json
+        fields:
+          - name: photos
+            label: "الصور"
+            label_singular: "صورة"
+            widget: list
+            summary: "{{fields.titre_ar}}"
+            fields:
+              - { name: photo, label: "الصورة", widget: image }
+              - { name: titre_ar, label: "التعليق (عربي)", widget: string }
+              - { name: titre_fr, label: "التعليق (فرنسي)", widget: string }
+              - { name: titre_en, label: "التعليق (إنجليزي – اختياري)", widget: string, required: false }
