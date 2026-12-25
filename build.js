@@ -77,7 +77,16 @@ for (const [nom, contenu] of Object.entries(blocs)) {
   if (a < 0 || b < a) throw Error(`Repère ${nom} introuvable dans index.html`); // Netlify garde alors la version en ligne
   html = html.slice(0, a + debut.length) + contenu + html.slice(b);
 }
-fs.writeFileSync(ici('index.html'), html);
+// Adresse officielle pour Google et le partage. Netlify fournit URL : elle suit le nom du site ou le domaine.
+const site = process.env.URL;
+const adresses = [];
+function officiel(p, chemin) {
+  if (!site) return p;
+  adresses.push(`${site}/${chemin}`);
+  return p.replace(/ *<link rel="canonical".*\n/, '').replace('</title>\n', () => `</title>\n  <link rel="canonical" href="${site}/${chemin}">\n`)
+    .replace(/(property="og:image" content=")(?!https?:)/, (_, a) => `${a}${site}/`); // adresse complète exigée par WhatsApp et Facebook
+}
+fs.writeFileSync(ici('index.html'), officiel(html, ''));
 
 // Pages des articles : index.html dont on remplace le contenu et les informations pour Google et le partage
 const l3 = (fr, ar, en) => `<span class="fr">${fr}</span><span class="ar">${ar}</span><span class="en">${en}</span>`;
@@ -93,9 +102,8 @@ function page(fichier, { titre, description, image, donnees, contenu }) {
   p = remplace(p, /<script type="application\/ld\+json">[\s\S]*?<\/script>/, () => donnees ? `<script type="application/ld+json">${JSON.stringify(donnees).replace(/</g, '\\u003c')}</script>` : '');
   p = remplace(p, /<main>[\s\S]*<\/main>/, () => `<main>\n${contenu}\n</main>`);
   p = p.replace(/href="#(?=[a-z])/g, 'href="index.html#').replace('<a href="articles.html">', '<a href="articles.html" aria-current="page">')
-    .replace(/(href|src)="(?!https?:|tel:|mailto:|[/#])/g, `$1="${base}`)
-    .replace(/(property="og:image" content=")(?!https?:)/, `$1${process.env.URL ? process.env.URL + '/' : base}`); // adresse complète exigée par WhatsApp et Facebook
-  fs.writeFileSync(ici(fichier), p);
+    .replace(/(href|src)="(?!https?:|tel:|mailto:|[/#])/g, `$1="${base}`);
+  fs.writeFileSync(ici(fichier), officiel(p, encodeURI(fichier.slice(0, -5)))); // Netlify sert les pages sans « .html »
 }
 
 page('articles.html', {
@@ -138,6 +146,11 @@ for (const x of articles.filter(aTexte)) {
       <a class="btn btn-outline" href="articles.html">${l3('Tous les articles', 'كل المقالات', 'All articles')}</a>
   </article>`,
   });
+}
+
+if (site) {
+  fs.writeFileSync(ici('sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${adresses.map(u => `  <url><loc>${e(u)}</loc></url>`).join('\n')}\n</urlset>\n`);
+  fs.writeFileSync(ici('robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${site}/sitemap.xml\n`);
 }
 
 // Sur Netlify, le dépôt GitHub est connu : on le renseigne pour la page /admin
