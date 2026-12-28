@@ -75,13 +75,9 @@ collections:
             label: "التأمين"
             widget: object
             fields:
-              - { name: photo, label: "الصورة", widget: image }
               - { name: titre_ar, label: "العنوان (عربي)", widget: string }
               - { name: titre_fr, label: "العنوان (فرنسي)", widget: string }
               - { name: titre_en, label: "العنوان (إنجليزي – اختياري)", widget: string, required: false }
-              - { name: texte_ar, label: "النص (عربي)", widget: text }
-              - { name: texte_fr, label: "النص (فرنسي)", widget: text }
-              - { name: texte_en, label: "النص (إنجليزي – اختياري)", widget: text, required: false }
 
       - name: parcours
         label: "المسيرة ومهام الخبرة – Parcours"

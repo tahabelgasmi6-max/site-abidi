@@ -1,6 +1,16 @@
 {
   "prix": [
     {
+      "photo": "/images/prix-sbeitla.jpg",
+      "date": "2026",
+      "titre_fr": "Trophée d'honneur",
+      "titre_en": "Honorary award",
+      "titre_ar": "درع تكريم",
+      "texte_fr": "Contribution au colloque « Les procédures pénales à l'épreuve de la pratique » – Sbeïtla",
+      "texte_en": "Contribution to the symposium “Criminal Procedure Put to the Test of Practice” – Sbeitla",
+      "texte_ar": "المساهمة في الندوة العلمية «الإجراءات الجزائية على محك التطبيق» – سبيطلة"
+    },
+    {
       "photo": "/images/prix-plaidoirie.jpg",
       "date": "2014 – 2015",
       "titre_fr": "Prix de la meilleure plaidoirie",
